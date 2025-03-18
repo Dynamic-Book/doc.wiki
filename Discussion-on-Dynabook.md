@@ -188,7 +188,7 @@ DrGeo is quite a complex application because you have both the dynamic knowledge
 
 This is too generic, all constructivist educational software since Papert and Kay would be included. What's new? What's different now? Do you have anything to say about why the older proposals didn't succeed?
 
-**---HF**: There are some details in the [introduction of Dynabook App](https://github.com/hilaire/dynabook/tree/main/resources/doc/DynabookApp). Nevertheless, I don't agree that _all constructivist educational software since Papert and Kay would be included_, Dynabook is not about constructivism.
+**---HF**: There are some details in the [introduction of Dynabook App](https://github.com/Dynamic-Book/doc/tree/main/technical/DyboApp). Nevertheless, I don't agree that _all constructivist educational software since Papert and Kay would be included_, Dynabook is not about constructivism.
 
 I never mentioned constructivism. To be honest, I don't subscribe to the idea of constructivism, it is most of the time an ineffective teaching model, although in some situation it is valuable. Read my article [Dynabook and its learning models](https://gnu-drgeo.blogspot.com/2018/07/the-dynabook-and-its-learning-models.html).
 
