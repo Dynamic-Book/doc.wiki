@@ -3,6 +3,12 @@
 
   * the file ``data.obj``, a tree of Smalltalk objects of the general user data (identity, classes, students, courses, topics, agenda description with time slot and days off and , etc.)
 
-  * the top directories of each user's school, named after the school name. Invalid chars of the school name are converted to #. For example ``CO Foron`` converted to ``CO#Foron``
+  * the schools' directory for each one set in the user data (Settings tool), named after the school name. Invalid chars of the school name are converted to #. For example ``CO Foron`` converted to ``CO#Foron``
 
   * the directory ``tasks`` enumerates in distinct directory, the data of the assigned tasks (written notes). Each directory contains a ``doc.dat``
+
+* In each school directory, the documents file are spread in sub directories structured as: ``SchoolName/ClassGroup/Lesson/Topic/TimeStamp``. For example:
+
+   * ``CO#Foron/1022/Mathématiques/Calcul#littéral/2025-08-16-19h30m45s``
+
+   * The time stamped directory contains the document files. A mandatory ``doc.obj``, tree of Smalltalk objects representing the pages' document -- sheets, written notes, interactive morphs. An optional annotated pdf document and its JPEG previews.
