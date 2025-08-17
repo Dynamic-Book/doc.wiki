@@ -22,3 +22,6 @@ For example with ``CO#Foron/1022/Mathématiques/Calcul#littéral/2025-08-16-19
 * 2025-08-16-19h30m45s the directory for the document created at this date and time.
 
 The time stamped leaf directory contains the document files: a mandatory ``doc.obj``, tree of Smalltalk objects representing the pages of the document -- sheets, written notes, interactive morphs; an optional annotated pdf document and its JPEG previews.
+
+## PDF document
+Dybo document can annotate PDF document. To do so, the Dybo document is created when importing a PDF file. This file is copied in the time stamped document directory and bitmap previews of the PDF document are generated at this same location.
