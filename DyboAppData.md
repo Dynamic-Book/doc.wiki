@@ -26,4 +26,4 @@ The time stamped leaf directory contains the document files: a mandatory ``doc.o
 ## PDF document
 Dybo document can annotate PDF document. To do so, the Dybo document is created when importing a PDF file. This file is copied in the time stamped document directory and bitmap previews of the PDF document are generated at this same location.
 
-* The program ``pdftocairo`` is used to generate the the bitmap preview. See the class method ``DySystem>>omport:to:pages:``.
+* The program ``pdftocairo`` is used to generate the the bitmap preview. See the class method ``DySystem>>import:to:pages:``.
