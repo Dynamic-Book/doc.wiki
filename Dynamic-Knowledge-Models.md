@@ -18,7 +18,9 @@ Display a calendar between two dates
 Several digital countdowns at once, each one with a short name.
 
 ## Geographic Maps
-Maps provided thought queries to openstreetmap The DSL let the user
-provided the terrestrial coordinates of the opposite corners of a
-spherical rectangle.  From an AI prompt the user describe on natural
-language the map he wants
+Generate geographic maps through queries to openstreetmap. A spherical rectangle is described by its 
+opposite corners expressed in terrestrial coordinates. This spherical rectangle is used to fetch
+a geographic map from Openstreetmap.
+
+An AI, trained for this DKM, is asked in natural language the wished map, without the use of terrestrial coordinates.
+For example: 'Give me a topographic map encompassing Lille and Douai'
