@@ -4,7 +4,7 @@ All must come with an appropriate DSL, easy to use.
 
 ## Ideal gas simulator
 
-## Chronograph with features for different use cases
+## Chronograph 
 Chronograph with preset time and nice looking hands, display also
 digital time. Several time laps can be measured
 
