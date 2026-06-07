@@ -24,3 +24,6 @@ a geographic map from Openstreetmap.
 
 An AI, trained for this DKM, is asked in natural language the wished map, without the use of terrestrial coordinates.
 For example: 'Give me a topographic map encompassing Lille and Douai'
+
+## Mind Map
+Display a mind map described with a dedicated DSL.
